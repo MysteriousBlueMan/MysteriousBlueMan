@@ -1,7 +1,9 @@
 # About me
 
-- I dream of becoming not only a programmer, but an animator.
-- I’m currently learning programming, completing university assignments.
-- Pronouns: He/Him
+Веб-разработчик (WordPress)
+Выпускник КГТУ, «Прикладная информатика».
+Стек: WordPress, HTML, CSS, PHP (базовый), Git.
+Проекты: critkino.ru; navyplayer.ru.
+Контакты: bden2610@gmail.com
 
 
